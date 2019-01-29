@@ -1,5 +1,5 @@
  
- |Sl.no|Name|contct no.|SRN|Email id|
+ |Sl.no|Name|Contact No.|SRN|Email id|
  |-----|----|----------|---|--------|
  |1|Bibi Hajira N|9108655122|01fe18bee023|01fe18bee023@kletech.ac.in|
  |2|Binayak Chanda|8140623201|01fe18bee024|01fe18bee024@kletech.ac.in|
