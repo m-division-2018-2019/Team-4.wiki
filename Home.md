@@ -1,3 +1,20 @@
+# Introduction
+Blindness is one of the largest disabilities in the world. From the statistics of world health organization 285 million people are visually challenged worldwide, 39 million people are blind and 246 have low vision. Visually challenged people can play an effective role in the society with the help of many assistive devices. In the modern world with rapid advancement in communication process, gadgets like cell phones and emails have become an inseparable part of modern lives. An electronic reading aid where the printed text was captured and it will recognize the character using the OCR system. The ARDUINO UNO board receives the ASCII representation of the character OCR system which correspondingly actuates the Braille display. The visually impaired person could understand the printed text when they touches the Braille setup. Other handheld devices that are developed for visually impaired people are web browser ultrasonic sensor for range measurement.
+
+**Braille** is a series of raised dots that can be read with the fingers by people who are blind or whose eyesight is not sufficient for reading printed material. Teachers, parents, and others who are not visually impaired ordinarily read braille with their eyes. Braille is not a language, but it is a code by which other languages may be written and read. The standard cells have one to six dots. The dots are arranged in two parallel columns of three positions each [6]. Thus the Basic requirement for a person to use this device is that he/she should have a basic knowledge of the Braille letters. Braille symbols are formed within units of space known as braille cells. A full braille cell consists of six raised dots arranged in two parallel rows each having three dots. The dot positions are identified by numbers from one through six. Sixty-four combinations are possible using one or more of these six dots. A single cell can be used to represent an alphabet letter, number, punctuation mark, or even a whole word.
+
+### Arduino based Refreshable Braille Display
+
+The project aims at implementing a refreshable Braille display controller that utilizes Arduino-an open source, cross platform prototyping tool based on easy-to-use hardware and software based on MCU20. It offers following suitable features:
+
+•Ease of Programming: It can be easily re-programmed using the desktop software provided by Arduino manufacturers allowing the user to add/remove text files using a PC.
+
+•Peripherals: Arduino board has in-built protection circuits and a reset button that allows the user to restart the program executed by the Micro-controller at any point of time along with in-built USB implementation for easy communication with PC.
+
+•Cross-Platform: A program made for a particular Arduino can be used on other Arduino .
+
+•Stand-alone System: All Arduino boards have inbuilt power regulators and can be powered via a USB cable or an external power supply that may be a wall-adapter or even a battery, allowing for portability.
+
 
 ***
 # Solutions To Our Problem
@@ -40,3 +57,5 @@
 |1.|Phototransistor||The phototransistor is a device that is able to sense light levels and alter the current flowing between emitter and collector according to the level of light it receives|https://www.electronics-notes.com/articles/electronic_components/transistor/what-is-a-phototransistor-tutorial.php|
 |2.|Electro-Tactile Display||An electro-tactile (electrocutaneous) display is a tactile display that directly activates sensory nerves in the skin by electrical current supplied from an electrode on the skin surface. Compared with a mechanical tactile display that is typically composed of vibrating pins, the electro-tactile display has several merits, such as thinness and mechanical robustness. However, there remain several issues to be solved, such as stabilization.|https://www.researchgate.net/publication/301711264_Electro-tactile_Display_Principle_and_Hardware|
 |3.|Smartphone||Smartphones are a class of mobile phones and of multi-purpose mobile computing devices.|https://en.wikipedia.org/wiki/Smartphone|
+
+***
