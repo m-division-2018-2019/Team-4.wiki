@@ -25,3 +25,9 @@
 |5.|Servomotor||A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.|https://en.wikipedia.org/wiki/Servomotor|
 |6.||Linear-Motion Bearing|A linear-motion bearing or linear slide is a bearing designed to provide free motion in one direction.|https://en.wikipedia.org/wiki/Linear-motion_bearing|
 |7.|Stepper||A stepper is a device used in the manufacture of integrated circuits (ICs) that is similar in operation to a slide projector or a photographic enlarger.|https://en.wikipedia.org/wiki/Stepper|
+## Braille Cell With Arduino 
+
+|SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
+|-------|-----------|----------|--------------------------------------|-----|
+|1.||P20 Braille Cell|Braille-line with 40 x P20 Braille-cells with 8 Dots,driven by Piezo-actuators (bending type). Active Backpanel for 8 cells each, steckable. Flat or concave tactile surface without or with one inter-action button possible.|https://web.metec-ag.de/downloads/braille-line-p20-40-cell.pdf|
+|2.|Arduino UNO||Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction|
