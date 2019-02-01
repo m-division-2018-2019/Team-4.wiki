@@ -19,7 +19,7 @@ The project aims at implementing a refreshable Braille display controller that u
 ***
 # Solutions To Our Problem
 ## 1. Braille Writer
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Visual%20Based%20Braille.jpg" width="350">
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="350">
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
