@@ -19,7 +19,7 @@ The project aims at implementing a refreshable Braille display controller that u
 ***
 # Solutions To Our Problem
 ## 1. Braille Writer
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="350">
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="600">
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -32,6 +32,7 @@ The project aims at implementing a refreshable Braille display controller that u
 |7.|Jumper Wire||A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.|https://en.wikipedia.org/wiki/Jump_wire|
 |8.|Arduino Voice Control||Arduino via Bluetooth, voice commands, and responds back to finish with Serial.print. You will receive your responses aloud from your mobile device.|https://play.google.com/store/apps/details?id=appinventor.ai_cempehlivan92.Arduino_Sesli_Kontrol|
 ## 2. Braille Embosser
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Braille%20Embosser.jpg" width="600">
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -42,7 +43,8 @@ The project aims at implementing a refreshable Braille display controller that u
 |5.|Servomotor||A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.|https://en.wikipedia.org/wiki/Servomotor|
 |6.||Linear-Motion Bearing|A linear-motion bearing or linear slide is a bearing designed to provide free motion in one direction.|https://en.wikipedia.org/wiki/Linear-motion_bearing|
 |7.|Stepper||A stepper is a device used in the manufacture of integrated circuits (ICs) that is similar in operation to a slide projector or a photographic enlarger.|https://en.wikipedia.org/wiki/Stepper|
-## 3. Braille Cell With Arduino 
+## 3. Braille Cell With Arduino
+ <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600"> <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
