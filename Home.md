@@ -32,13 +32,8 @@ The project aims at implementing a refreshable Braille display controller that u
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
-|1.|Arduino Mega||Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction|
-|2.|RAMPS Board||In RAMPS, the resistors and capacitors are now surface mount to fit more passive components. This does add another set of steps to assembly, but we stuck with larger sizes to make it fairly painless.|https://reprap.org/wiki/RAMPS_1.4|
-|3.|Stepper Driver||The A4988 is a microstepping driver for controlling bipolar stepper motors which has built-in translator for easy operation. This means that we can control the stepper motor with just 2 pins from our controller, or one for controlling the rotation direction and the other for controlling the steps.|https://howtomechatronics.com/tutorials/arduino/how-to-control-stepper-motor-with-a4988-driver-and-arduino/|
-|4.|End Stops||Hardware endstops are electrically connected to the endstop ports of the printer control board and will provide a signal when the endstop condition is met.|http://marlinfw.org/docs/hardware/endstops.html|
-|5.|Servomotor||A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.|https://en.wikipedia.org/wiki/Servomotor|
-|6.||Linear-Motion Bearing|A linear-motion bearing or linear slide is a bearing designed to provide free motion in one direction.|https://en.wikipedia.org/wiki/Linear-motion_bearing|
-|7.|Stepper||A stepper is a device used in the manufacture of integrated circuits (ICs) that is similar in operation to a slide projector or a photographic enlarger.|https://en.wikipedia.org/wiki/Stepper|
+|1.|Arduino Mega, RAMPS Board, Stepper Driver, End Stops, Servomotor, Linear-Motion Bearing, Stepper||In this prototype, the frame is built first using 3D printing. The encoder is the main part in the embosser. This prototype prints the braille mechanism on the paper.|https://www.arduino.cc/en/Guide/Introduction|
+
 ## 3. Braille Cell With Arduino
  <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600"> <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
 
