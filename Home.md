@@ -35,7 +35,10 @@ The project aims at implementing a refreshable Braille display controller that u
 |1.|Arduino Mega, RAMPS Board, Stepper Driver, End Stops, Servomotor, Linear-Motion Bearing, Stepper||In this prototype, the frame is built first using 3D printing. The encoder is the main part in the embosser. This prototype prints the braille mechanism on the paper.|https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/|
 
 ## 3. Braille Cell With Arduino
- <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600"> <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
+Reference Links:
+<br>https://forum.arduino.cc/index.php?topic=303357.0
+<br>https://www.youtube.com/watch?v=3zqth08wQBs
+<br><br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600"> <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
