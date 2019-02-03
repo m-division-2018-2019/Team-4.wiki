@@ -47,7 +47,9 @@ Reference Links:
 |3.|Potentiometer||A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.|https://en.wikipedia.org/wiki/Potentiometer|
 |4.|DC-to-DC converter||A DC-to-DC converter is an electronic circuit or electromechanical device that converts a source of direct current (DC) from one voltage level to another. It is a type of electric power converter. Power levels range from very low (small batteries) to very high (high-voltage power transmission).|https://en.wikipedia.org/wiki/DC-to-DC_converter|
 ## 4. Tactile Vision Substitution with Smartphone & Electro-Tactile Display
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
+Reference Links:
+<br>https://www.youtube.com/watch?v=dEWokSm-bdE
+<br><br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
