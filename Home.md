@@ -61,6 +61,9 @@ Reference Links:
 |2.|Electro-Tactile Display||An electro-tactile (electrocutaneous) display is a tactile display that directly activates sensory nerves in the skin by electrical current supplied from an electrode on the skin surface. Compared with a mechanical tactile display that is typically composed of vibrating pins, the electro-tactile display has several merits, such as thinness and mechanical robustness. However, there remain several issues to be solved, such as stabilization.|https://www.researchgate.net/publication/301711264_Electro-tactile_Display_Principle_and_Hardware|
 |3.|Smartphone||Smartphones are a class of mobile phones and of multi-purpose mobile computing devices.|https://en.wikipedia.org/wiki/Smartphone|
 
+## Braille Translator
 
+
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
 
 ***
