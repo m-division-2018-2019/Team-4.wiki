@@ -49,6 +49,7 @@ Reference Links:
 |2.|Arduino UNO||Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction|
 |3.|Potentiometer||A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.|https://en.wikipedia.org/wiki/Potentiometer|
 |4.|DC-to-DC converter||A DC-to-DC converter is an electronic circuit or electromechanical device that converts a source of direct current (DC) from one voltage level to another. It is a type of electric power converter. Power levels range from very low (small batteries) to very high (high-voltage power transmission).|https://en.wikipedia.org/wiki/DC-to-DC_converter|
+
 ## 4. Tactile Vision Substitution with Smartphone & Electro-Tactile Display
 Reference Links:
 <br>https://www.youtube.com/watch?v=dEWokSm-bdE
@@ -59,5 +60,7 @@ Reference Links:
 |1.|Phototransistor||The phototransistor is a device that is able to sense light levels and alter the current flowing between emitter and collector according to the level of light it receives|https://www.electronics-notes.com/articles/electronic_components/transistor/what-is-a-phototransistor-tutorial.php|
 |2.|Electro-Tactile Display||An electro-tactile (electrocutaneous) display is a tactile display that directly activates sensory nerves in the skin by electrical current supplied from an electrode on the skin surface. Compared with a mechanical tactile display that is typically composed of vibrating pins, the electro-tactile display has several merits, such as thinness and mechanical robustness. However, there remain several issues to be solved, such as stabilization.|https://www.researchgate.net/publication/301711264_Electro-tactile_Display_Principle_and_Hardware|
 |3.|Smartphone||Smartphones are a class of mobile phones and of multi-purpose mobile computing devices.|https://en.wikipedia.org/wiki/Smartphone|
+
+
 
 ***
