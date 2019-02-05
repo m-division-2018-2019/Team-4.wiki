@@ -6,7 +6,9 @@ Blindness is one of the largest disabilities in the world. From the statistics o
 
 <img src="https://www.rnib.org.uk/sites/default/files/Z_uncontracted_grade_one_braille_explained.jpg" width="600">
 
-**Braille** is a series of raised dots that can be read with the fingers by people who are blind or whose eyesight is not sufficient for reading printed material. Teachers, parents, and others who are not visually impaired ordinarily read braille with their eyes. Braille is not a language, but it is a code by which other languages may be written and read. The standard cells have one to six dots. The dots are arranged in two parallel columns of three positions each [6]. Thus the Basic requirement for a person to use this device is that he/she should have a basic knowledge of the Braille letters. Braille symbols are formed within units of space known as braille cells. A full braille cell consists of six raised dots arranged in two parallel rows each having three dots. The dot positions are identified by numbers from one through six. Sixty-four combinations are possible using one or more of these six dots. A single cell can be used to represent an alphabet letter, number, punctuation mark, or even a whole word.
+Fig 1. Braille Code
+
+**Braille** is a series of raised dots that can be read with the fingers by people who are blind or whose eyesight is not sufficient for reading printed material. Teachers, parents, and others who are not visually impaired ordinarily read braille with their eyes. Braille is not a language, but it is a code by which other languages may be written and read. The standard cells have one to six dots. The dots are arranged in two parallel columns of three positions each. Thus the Basic requirement for a person to use this device is that he/she should have a basic knowledge of the Braille letters. Braille symbols are formed within units of space known as braille cells. A full braille cell consists of six raised dots arranged in two parallel rows each having three dots. The dot positions are identified by numbers from one through six. Sixty-four combinations are possible using one or more of these six dots. A single cell can be used to represent an alphabet letter, number, punctuation mark, or even a whole word.
 
 ### Arduino Based Refreshable Braille Display
 
@@ -26,6 +28,8 @@ The project aims at implementing a refreshable Braille display controller that u
 ## 1. Braille Writer
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="600">
 
+Fig 2. Arduino Based Braille Printing Mechanism [1]
+
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
 |1.|Arduino Nano, Stepper Driver, Bluetooth Transceiver Module, Stepper Motor, SG90 Continuous Rotation 360 Degree Servo Motor, Servo Motor SG-90 180 Degree, Jumper Wire, Arduino Voice Control||This prototype prints the braille mechanism on a paper which helps the blind people to read it. The mechanism behind this are creating linear motion for writer with the help of stepper motor, which provides high accuracy. To press braille mechanism in the paper, they needed up and down motion which was acquired with the help of servo meter. But this could also have been acquired with the help of solenoid actuator. A bluetooth module is set to go for arduino voice control.|https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/|
@@ -33,15 +37,20 @@ The project aims at implementing a refreshable Braille display controller that u
 ## 2. Braille Embosser
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Braille%20Embosser.jpg" width="600">
 
+Fig 3. Braille Embosser [2]
+
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
 |1.|Arduino Mega, RAMPS Board, Stepper Driver, End Stops, Servomotor, Linear-Motion Bearing, Stepper||In this prototype, the frame is built first using 3D printing. The encoder is the main part in the embosser. This prototype prints the braille mechanism on the paper.|https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/|
 
 ## 3. Braille Cell With Arduino
-Reference Links:
-<br>https://forum.arduino.cc/index.php?topic=303357.0
-<br>https://www.youtube.com/watch?v=3zqth08wQBs
-<br><br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600"> <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600">
+
+Fig 4. Representation of Cells in Braille form [3]
+
+<br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
+
+Fig 5. Working of Cells in form of Braille [4]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -51,9 +60,10 @@ Reference Links:
 |4.|DC-to-DC converter||A DC-to-DC converter is an electronic circuit or electromechanical device that converts a source of direct current (DC) from one voltage level to another. It is a type of electric power converter. Power levels range from very low (small batteries) to very high (high-voltage power transmission).|https://en.wikipedia.org/wiki/DC-to-DC_converter|
 
 ## 4. Tactile Vision Substitution with Smartphone & Electro-Tactile Display
-Reference Links:
-<br>https://www.youtube.com/watch?v=dEWokSm-bdE
-<br><br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
+
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
+
+Fig 6. Tactile Braille Mechanism [5]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -65,8 +75,20 @@ Reference Links:
 
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Rasberry%20Pie.png" width="500" height="300">
 
+Fig 7. Braille Representation Using Raspberry Pi [6]
+
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
 |1.|Raspberry Pi, LED Lights, Connecting Wires, PC Connection||This is a Braille Generator prototype created using Raspberry Pi.They use Raspberry Pi to convert from file txt that they get from their connected computer to the braille text.The LED visualize the Braille, and the box with 6 hole visualize the Braille. The holes can be exchanged with solenoid actuator, which will help the blind to read by using hand over the scripted braille and due to raised points out of 6 and they can recognize the character.|https://www.youtube.com/watch?v=Cs96dkFg2wA|
+
+<b>References
+1) https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/
+2) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
+3) https://forum.arduino.cc/index.php?topic=303357.0
+4) https://www.youtube.com/watch?v=3zqth08wQBs
+5) https://www.youtube.com/watch?v=dEWokSm-bdE
+6) https://www.youtube.com/watch?v=Cs96dkFg2wA
+7) 
+
 
 ***
