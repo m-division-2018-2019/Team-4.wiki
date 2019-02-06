@@ -32,10 +32,13 @@
 * Table mounted setup.
 
 ***
-|GOALS|Showcase English alphabets|Low and affordable cost|Accessibility by the age group|Table mounted|Score|
 
+|GOALS|Showcase English Alphabets|Low and Affordable Cost|Accessibility by the Age Group|Table Mounted|Score|
 |-----|--------------------------|-----------------------|------------------------------|-------------|-----|
-|Showcase English alphabets|*|1|1|1|3|
+|<b>Showcase English Alphabets|*|1|1|1|3|
+|<b>Low and Affordable Cost|0|*|1|1|2|
+|<b>Accessibility by the Age Group|0|0|*|1|1|
+|<b>Table Mounted|0|0|0|*|0|
 
 
 
