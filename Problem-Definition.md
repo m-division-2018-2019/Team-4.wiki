@@ -1,3 +1,5 @@
+
+***
 |S.L. No|Questions|Answers|Objectives\Constraints\Functions|
 |-------|---------|-------|--------------------------------|
 |1.|What must be the prime purpose of the machine?|The machine that can accept data in the form of alphabets or words and convert it to Braille code.|Objective|
@@ -21,3 +23,11 @@
 |------|------------|------------|
 |1.|Based on the requirement of conversion.|The machine should be programmed to represent Braille.Braille is a code consisting of six dots,the number and arrangement of these dots distinguish the letters.|
 |2.|It shall be greatly utilised in education sector.(schools,office)|It must be easily handled by young children(7-17) as well as profound for official use.|
+
+***
+**Observations** **are**:
+* Showcase english alphabets.
+* Low and affordable cost.
+* Accessibility by age groups.
+* Table mounted setup.
+
