@@ -7,7 +7,7 @@
 |5.|What conditions must be satisfied when it is to be refreshable?|-The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Constraint and Function|
 |6.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|Constraint and Function|
 |7.|What must its speed in terms of letters/minutes?| It must be at a medium defined pace.It can be 12 letter/min. |Constraint|
-|8.|What age group might use it ?|– It should be accessible by the people of any age group (with a  max. density in 12-36 age group)|Objective|
+|8.|What age group might use it ?|It should be accessible by the people of any age group (with a  max. density in 12-36 age group).|Objective|
 |9.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
 |10.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
 |11.|What kind of input will it be?|The input must be letters of the word given by the smartphone.|Constraints|
