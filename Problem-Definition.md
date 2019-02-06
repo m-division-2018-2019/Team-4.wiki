@@ -40,5 +40,10 @@
 |<b>Accessibility by the Age Group|0|0|*|1|1|
 |<b>Table Mounted|0|0|0|*|0|
 
+***
+**Problem definition versions**:
+* Version 1.1- Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-45 yrs) and must be table mounted.
+* Version 1.2-  Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-45 yrs) and must be table mounted.the input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke.
+
 
 
