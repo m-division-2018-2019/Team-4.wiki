@@ -13,7 +13,7 @@
 |11.|What kind of input will it be?|The input must be letters of the word given by the smartphone.|Constraints|
 |12.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|Function|
 |13.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Objective|
-|14.|What is the role of the machine to make sure that the users should understand it?|The machine should emboss the cells for the users to interpret the letter.|
+|14.|What is the role of the machine to make sure that the users should understand it?|The machine should emboss the cells for the users to interpret the letter.|Function|
 
 
 ***
