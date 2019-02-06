@@ -93,41 +93,32 @@ Vision for Auditory Depth Images and Speech
 Navigation of Visually Impaired Users “ , IEEE
 Transactions on Consumer Electronics, Vol. 57, No.
 4, November, 2011. 
-8) Francisco CMB Oliveira, Francis Quek, Member,
-IEEE, Heidi Cowan, and Bing Fang, “The Haptic
-Deictic System-HDS: Bringing Blind Students to
-Mainstream Classrooms”, IEEE Transactions on
-Haptics, vol. 5, no. 2, April-June,2012.
-9) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
-Aid for Visually Impaired in Reading Printed Text”,
-International Journal of Scientific & Engineering
-Research, Volume 4, Issue 5, May, 2013.
-10) Joshi Kumar.A.V, Visu.A, Mohan Raj.S, Madhan
+8) Joshi Kumar.A.V, Visu.A, Mohan Raj.S, Madhan
 Prabhu.T , Kalaiselvi.V.K.G,” PENPAL- Electronic
 Pen Aiding Visually Impaired in Reading and
 Visualizing Textual Contents”, IEEE International
 Conference on Technology for Education, June, 2011.
-11) Riley, Mike (March 7, 2012). Programming your
+9) Riley, Mike (March 7, 2012). Programming your
 Home: Automate with Arduino, Android, and your
 computer(1sted.). Pragmatic bookshelf .Pp.200.
 ISBN 978-1-934356-90-6.
-12) Rex, E.J., Koenig, A.J Wormsley, D.P. & Baker ,
+10) Rex, E.J., Koenig, A.J Wormsley, D.P. & Baker ,
 R.L. (1994) . Foundations of Braille litreacy. New
 York: American Foundation for the Blind.
-13) K. Mahesh, Dr.K.Kuppusamy, L.Santhoshi , “Web
+11) K. Mahesh, Dr.K.Kuppusamy, L.Santhoshi , “Web
 Browsing For Visually Impaired People Through
 Handheld Devices”,International Journal of
 Engineering Research and Applications (IJERA)
 ISSN: 2248-9622Vol. 2, Issue 3, May-June, 2012.
-14) M. Smitha, T. Ayesha Rumana, “Talking Handheld
+12) M. Smitha, T. Ayesha Rumana, “Talking Handheld
 Device For Visually Challenged Person”, IJCSMC,
 Vol. 2, Issue. 5, May 2013.
-15) Ashwini Naik, Dr. M S Panse “Modeling of
+13) Ashwini Naik, Dr. M S Panse “Modeling of
 Ultrasonic Sensor for Range Measurement for
 Visually Impaired”, International Journal of
 Emerging Technology and Advanced Engineering,
 Volume 2, Issue 4, April 2012.
-16) Filippo Battaglia and Giancarlo Iannizzotto,“An
+14) Filippo Battaglia and Giancarlo Iannizzotto,“An
 Open Architecture to Develop a Handheld Device for
 Helping Visually Impaired People”, IEEE
 Transactions on Consumer Electronics, Vol. 58, No.
