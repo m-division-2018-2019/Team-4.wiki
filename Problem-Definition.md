@@ -16,7 +16,7 @@
 
 
 ***
-|S.L.NO|Observations|Requirements|
+|S.L.No|Observations|Requirements|
 |------|------------|------------|
-|1.|Based on the requirement of conversion|The machine should be programmed to represent Braille.Braille is a code consisting of six dots,the number and arrangement of these dots distinguish the letters.|
+|1.|Based on the requirement of conversion.|The machine should be programmed to represent Braille.Braille is a code consisting of six dots,the number and arrangement of these dots distinguish the letters.|
 |2.|It shall be greatly utilised in education sector.(schools,office)|It must be easily handled by young children(7-17) as well as profound for official use.|
