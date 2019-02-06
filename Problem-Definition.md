@@ -26,8 +26,15 @@
 
 ***
 **Observations** **are**:
-* Showcase english alphabets.
+* Showcase English alphabets.
 * Low and affordable cost.
 * Accessibility by age groups.
 * Table mounted setup.
+
+***
+|S.L.No|GOALS|Showcase English alphabets|Low and affordable cost|Accessibility by the age group|Table mounted|Score|
+
+|------|--------------------------|-----------------------|-----------------------------|-------------|-----|
+|1.|
+
 
