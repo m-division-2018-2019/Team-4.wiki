@@ -6,11 +6,10 @@
 |4.|What other features must the device include?|The features that the machine should possess may include led setup to indicate the letter being felt , time gap of 1 second after each letter of the same word and of 3 second after each word.|Constraint|
 |5.|What conditions must be satisfied when it is to be refreshable?|-The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Constraint and Function|
 |6.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|Constraint and Function|
-|7.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|Constraint and Function|
-|8.|What must its speed in terms of letters/minutes?| It must be at a medium defined pace.It can be 12 letter/min. |Constraint|
-|9.|What age group might use it ?|– It should be accessible by the people of any age group (with a  max. density in 12-36 age group)|Objective|
-|10.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
-|11.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
-|12.|What kind of input will it be?|The input must be letters of the word given by the smartphone.|Constraints|
-|13.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|function|
-|14.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Constraints|
+|7.|What must its speed in terms of letters/minutes?| It must be at a medium defined pace.It can be 12 letter/min. |Constraint|
+|8.|What age group might use it ?|– It should be accessible by the people of any age group (with a  max. density in 12-36 age group)|Objective|
+|9.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
+|10.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
+|11.|What kind of input will it be?|The input must be letters of the word given by the smartphone.|Constraints|
+|12.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|function|
+|13.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Constraints|
