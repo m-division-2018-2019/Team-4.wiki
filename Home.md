@@ -98,5 +98,6 @@ computer(1st edition). ISBN 978-1-934356-90-6.
 9) M. Smitha, T. Ayesha Rumana, “Talking Handheld
 Device For Visually Challenged Person”, IJCSMC,
 Vol. 2, Issue. 5, May 2013.
+10) https://en.wikipedia.org/wiki/Braille
 
 ***
