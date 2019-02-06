@@ -11,5 +11,9 @@
 |9.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
 |10.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
 |11.|What kind of input will it be?|The input must be letters of the word given by the smartphone.|Constraints|
-|12.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|function|
-|13.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Constraints|
+|12.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|Function|
+|13.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Objective|
+
+
+***
+
