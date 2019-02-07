@@ -29,11 +29,11 @@ The project aims at implementing a refreshable Braille display controller that u
 ## 1. Braille Cell With Arduino
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600">
 
-Fig 4. Representation of Cells in Braille form [3]
+Fig 1. Representation of Cells in Braille form [1]
 
 <br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
 
-Fig 5. Working of Cells in form of Braille [4]
+Fig 2. Working of Cells in form of Braille [2]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -46,7 +46,7 @@ Fig 5. Working of Cells in form of Braille [4]
 
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
 
-Fig 6. Tactile Braille Mechanism [5]
+Fig 3. Tactile Braille Mechanism [3]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -57,7 +57,7 @@ Fig 6. Tactile Braille Mechanism [5]
 ## 3. Braille Writer
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="600">
 
-Fig 2. Arduino Based Braille Printing Mechanism [1]
+Fig 4. Arduino Based Braille Printing Mechanism [4]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -66,7 +66,7 @@ Fig 2. Arduino Based Braille Printing Mechanism [1]
 ## 4. Braille Embosser
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Braille%20Embosser.jpg" width="600">
 
-Fig 3. Braille Embosser [2]
+Fig 5. Braille Embosser [5]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
@@ -76,7 +76,7 @@ Fig 3. Braille Embosser [2]
 
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Rasberry%20Pie.png" width="500" height="300">
 
-Fig 7. Braille Representation Using Raspberry Pi [6]
+Fig 6. Braille Representation Using Raspberry Pi [6]
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
