@@ -85,9 +85,9 @@ Fig 6. Braille Representation Using Raspberry Pi [6]
 <b>References:
 1) https://forum.arduino.cc/index.php?topic=303357.0
 2) https://www.youtube.com/watch?v=3zqth08wQBs
-3) https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/
-4) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
-5) https://www.youtube.com/watch?v=dEWokSm-bdE
+3) https://www.youtube.com/watch?v=dEWokSm-bdE
+4) https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/
+5) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
 6) https://www.youtube.com/watch?v=Cs96dkFg2wA
 7) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
 Aid for Visually Impaired in Reading Printed Text”,
