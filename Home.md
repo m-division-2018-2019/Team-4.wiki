@@ -95,10 +95,6 @@ Many of us learned to read dragging our finger across the paper to avoid getting
 The ring, developed by researchers at the MIT Media Laboratory, uses an algorithm specially created to recognize words, which in turn are then sent to a program that reads them aloud. As the person moves his/her finger across the page, the device emits signals –in the form of sounds or vibrations- to prevent switching lines unintentionally.
 In its current stage of development, the ring must be connected to a computer that interprets and reads the text, but its creators are already developing a version that could run on a mobile phone.
 
-## 7. OrCam MyReader
-
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/orcam155_1.jpg" width="500" height="300">
-
 <b>References:
 1) https://forum.arduino.cc/index.php?topic=303357.0
 2) https://www.youtube.com/watch?v=3zqth08wQBs
@@ -107,16 +103,15 @@ In its current stage of development, the ring must be connected to a computer th
 5) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
 6) https://www.youtube.com/watch?v=Cs96dkFg2wA
 7) https://www.bbvaopenmind.com/en/technology-for-blind-people-beyond-braille/
-8) https://www.orcam.com/en/myreader2/
-9) https://en.wikipedia.org/wiki/Braille
-10) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
+8) https://en.wikipedia.org/wiki/Braille
+9) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
 Aid for Visually Impaired in Reading Printed Text”,
 International Journal of Scientific & Engineering
 Research, Volume 4, Issue 5, May, 2013.
-11) Riley, Mike (March 7, 2012). Programming your
+10) Riley, Mike (March 7, 2012). Programming your
 Home: Automate with Arduino, Android, and your
 computer(1st edition). ISBN 978-1-934356-90-6.
-12) M. Smitha, T. Ayesha Rumana, “Talking Handheld
+11) M. Smitha, T. Ayesha Rumana, “Talking Handheld
 Device For Visually Challenged Person”, IJCSMC,
 Vol. 2, Issue. 5, May 2013. 
 
