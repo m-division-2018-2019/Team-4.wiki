@@ -86,6 +86,13 @@ Fig 6. Braille Representation Using Raspberry Pi [6]
 |-------|-----------|----------|--------------------------------------|-----|
 |1.|Raspberry Pi, LED Lights, Connecting Wires, PC Connection||This is a Braille Generator prototype created using Raspberry Pi.They use Raspberry Pi to convert from file txt that they get from their connected computer to the braille text.The LED visualize the Braille, and the box with 6 hole visualize the Braille. The holes can be exchanged with solenoid actuator, which will help the blind to read by using hand over the scripted braille and due to raised points out of 6 and they can recognize the character.|https://www.youtube.com/watch?v=Cs96dkFg2wA|
 
+A RING TO READ ANY TEXT
+![](https://www.bbvaopenmind.com/wp-content/uploads/2015/04/BBVA-OpenMind-ventana-braile-reportaje-1-1-1.jpg)
+Many of us learned to read dragging our finger across the paper to avoid getting lost. This intuitive gesture can help blind and visually impaired people to interpret printed text through a ring-like device that is able to recognize text and read it aloud.
+The ring, developed by researchers at the MIT Media Laboratory, uses an algorithm specially created to recognize words, which in turn are then sent to a program that reads them aloud. As the person moves his/her finger across the page, the device emits signals –in the form of sounds or vibrations- to prevent switching lines unintentionally.
+
+In its current stage of development, the ring must be connected to a computer that interprets and reads the text, but its creators are already developing a version that could run on a mobile phone.
+
 <b>References:
 1) https://forum.arduino.cc/index.php?topic=303357.0
 2) https://www.youtube.com/watch?v=3zqth08wQBs
