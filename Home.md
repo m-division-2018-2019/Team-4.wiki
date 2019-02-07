@@ -49,6 +49,8 @@ The arduino board is handling the code for metec 5 x P20 braille cell to represe
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
 
 Fig 3. Tactile Braille Mechanism [3]
+<br><br>
+The system is composed of an electro-tactile display with 512 electrodes, the same number of optical sensors beneath each electrode, and a smartphone with a camera and an LCD. The smartphone acquires the surrounding view, conducts image processing and displays the image on the LCD. The image is captured by the optical sensors and converted to a tactile image by the electro-tactile display. 
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
