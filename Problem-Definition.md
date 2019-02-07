@@ -9,7 +9,7 @@
 |5.|What might be the cost range of the desired machine?|The cost must be low and affordable|Objective|
 |6.|What other features must the device include?|The features that the machine should possess may include led setup to indicate the letter being felt , time gap of 1 second after each letter of the same word and of 3 second after each word.|Constraint|
 |7.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
-|8.|What conditions must be satisfied when it is to be refreshable?|-The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Function and Constraint|
+|8.|What conditions must be satisfied when it is to be refreshable?|The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Function and Constraint|
 |9.|What must its speed in terms of letters/minutes?| It must be at a medium defined pace.It can be 12 letter/min. |Constraint|
 |10.|What age group might use it ?|It should be accessible by the people of any age group (with a  max. density in 12-36 age group).|Objective|
 |11.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
@@ -34,7 +34,7 @@ Based on the information given the following table explains the requirements nee
 * Table mounted setup.
 
 ***
-PCC
+<b>PCC</b>
 
 |GOALS|Showcase English Alphabets|Low and Affordable Cost|Accessibility by the Age Group|Table Mounted|Score|
 |-----|--------------------------|-----------------------|------------------------------|-------------|-----|
