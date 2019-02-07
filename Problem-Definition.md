@@ -3,26 +3,27 @@
 |S.L. No|Questions|Answers|Objectives\Constraints\Functions|
 |-------|---------|-------|--------------------------------|
 |1.|What must be the prime purpose of the machine?|The machine that can accept data in the form of alphabets or words and convert it to Braille code.|Objective|
-|2.|How must an input be given to the machine?|The input must be provided by the smartphone.|Objective and Constraint|
-|3.|What might be the cost range of the desired machine?|The cost must be low and affordable.|Objective and Constraint|
-|4.|What other features must the device include?|The features that the machine should possess may include led setup to indicate the letter being felt , time gap of 1 second after each letter of the same word and of 3 second after each word.|Constraint|
-|5.|What conditions must be satisfied when it is to be refreshable?|-The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Constraint and Function|
-|6.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|Constraint and Function|
-|7.|What must its speed in terms of letters/minutes?| It must be at a medium defined pace.It can be 12 letter/min. |Constraint|
-|8.|What age group might use it ?|It should be accessible by the people of any age group (with a  max. density in 12-36 age group).|Objective|
-|9.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
-|10.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
-|11.|What kind of input will it be?|The input must be letters of the word given by the smartphone.|Constraints|
-|12.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|Function|
-|13.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Objective|
+|2.|How must the information accessing take place?|The machine that should accept data from the smartphone . |Objective and Constraint|
+|3.|How must an input be given to the machine?|The input must be provided by the smartphone.|Constraint|
+|4.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|Constraint and function|
+|5.|What might be the cost range of the desired machine?|The cost must be low and affordable|objective|
+|6.|What other features must the device include?|The features that the machine should possess may include led setup to indicate the letter being felt , time gap of 1 second after each letter of the same word and of 3 second after each word.|Constraint|
+|7.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
+|8.|What conditions must be satisfied when it is to be refreshable?|-The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Constraint and Function|
+|9.|What must its speed in terms of letters/minutes?| It must be at a medium defined pace.It can be 12 letter/min. |Constraint|
+|10.|What age group might use it ?|It should be accessible by the people of any age group (with a  max. density in 12-36 age group).|Objective|
+|11.|Is portability a criteria? |The device must be easy to setup and access and should be table mounted , portability need not be regarded requisite.|Objective|
+|12.|How must the device produce an output ?|The output should lay in accordance with the Braille Unicode standards.|Objective|
+|13.|What must be learning outcome of the device?|The person must be able to interpret the letter precisely and understand and replicate the word.|Function|
 |14.|What is the role of the machine to make sure that the users should understand it?|The machine should emboss the cells for the users to interpret the letter.|Function|
 
 
 ***
+Based on the information given the following table explains the requirements needed for better analyzation.
 |S.L.No|Observations|Requirements|
 |------|------------|------------|
 |1.|Based on the requirement of conversion.|The machine should be programmed to represent Braille.Braille is a code consisting of six dots,the number and arrangement of these dots distinguish the letters.|
-|2.|It shall be greatly utilised in education sector.(schools,office)|It must be easily handled by young children(7-17) as well as profound for official use.|
+|2.|It shall be greatly utilised in education sector.(schools,office)|It must be easily handled by young children(7-37) as well as profound for official use.|
 
 ***
 **Observations** **are**:
