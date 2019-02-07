@@ -34,6 +34,8 @@ Fig 1. Representation of Cells in Braille form [1]
 <br><img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Metec%20P20%20Braille.png" width="450" height="300">
 
 Fig 2. Working of Cells in form of Braille [2]
+<br>
+The arduino board is handling the code for metec 5 x P20 braille cell to represent braille code. The potentiometer is controlling the speed at which the 5 x P20 braille cell should represent the braille code. Here, P20 braille cell is connected with Back-panel P20 to get the input from arduino.
 
 |SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
 |-------|-----------|----------|--------------------------------------|-----|
