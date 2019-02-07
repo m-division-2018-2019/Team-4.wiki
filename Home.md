@@ -25,25 +25,8 @@ The project aims at implementing a refreshable Braille display controller that u
 
 ***
 # Solutions To Our Problem
-## 1. Braille Writer
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="600">
 
-Fig 2. Arduino Based Braille Printing Mechanism [1]
-
-|SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
-|-------|-----------|----------|--------------------------------------|-----|
-|1.|Arduino Nano, Stepper Driver, Bluetooth Transceiver Module, Stepper Motor, SG90 Continuous Rotation 360 Degree Servo Motor, Servo Motor SG-90 180 Degree, Jumper Wire, Arduino Voice Control||This prototype prints the braille mechanism on a paper which helps the blind people to read it. The mechanism behind this are creating linear motion for writer with the help of stepper motor, which provides high accuracy. To press braille mechanism in the paper, they needed up and down motion which was acquired with the help of servo meter. But this could also have been acquired with the help of solenoid actuator. A bluetooth module is set to go for arduino voice control.|https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/|
-
-## 2. Braille Embosser
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Braille%20Embosser.jpg" width="600">
-
-Fig 3. Braille Embosser [2]
-
-|SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
-|-------|-----------|----------|--------------------------------------|-----|
-|1.|Arduino Mega, RAMPS Board, Stepper Driver, End Stops, Servomotor, Linear-Motion Bearing, Stepper||In this prototype, the frame is built first using 3D printing. The encoder is the main part in the embosser. This prototype prints the braille mechanism on the paper.|https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/|
-
-## 3. Braille Cell With Arduino
+## 1. Braille Cell With Arduino
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/ArduinoP20.jpg" width="400" height="600">
 
 Fig 4. Representation of Cells in Braille form [3]
@@ -59,7 +42,7 @@ Fig 5. Working of Cells in form of Braille [4]
 |3.|Potentiometer||A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.|https://en.wikipedia.org/wiki/Potentiometer|
 |4.|DC-to-DC converter||A DC-to-DC converter is an electronic circuit or electromechanical device that converts a source of direct current (DC) from one voltage level to another. It is a type of electric power converter. Power levels range from very low (small batteries) to very high (high-voltage power transmission).|https://en.wikipedia.org/wiki/DC-to-DC_converter|
 
-## 4. Tactile Vision Substitution with Smartphone & Electro-Tactile Display
+## 2. Tactile Vision Substitution with Smartphone & Electro-Tactile Display
 
 <img src="https://github.com/m-division-2018-2019/Team-4/blob/master/hamsa-touch.jpg" width="500" height="300">
 
@@ -70,6 +53,24 @@ Fig 6. Tactile Braille Mechanism [5]
 |1.|Phototransistor||The phototransistor is a device that is able to sense light levels and alter the current flowing between emitter and collector according to the level of light it receives|https://www.electronics-notes.com/articles/electronic_components/transistor/what-is-a-phototransistor-tutorial.php|
 |2.|Electro-Tactile Display||An electro-tactile (electrocutaneous) display is a tactile display that directly activates sensory nerves in the skin by electrical current supplied from an electrode on the skin surface. Compared with a mechanical tactile display that is typically composed of vibrating pins, the electro-tactile display has several merits, such as thinness and mechanical robustness. However, there remain several issues to be solved, such as stabilization.|https://www.researchgate.net/publication/301711264_Electro-tactile_Display_Principle_and_Hardware|
 |3.|Smartphone||Smartphones are a class of mobile phones and of multi-purpose mobile computing devices.|https://en.wikipedia.org/wiki/Smartphone|
+ 
+## 3. Braille Writer
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Arduino%20Program%20Print%20Braille.png" width="600">
+
+Fig 2. Arduino Based Braille Printing Mechanism [1]
+
+|SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
+|-------|-----------|----------|--------------------------------------|-----|
+|1.|Arduino Nano, Stepper Driver, Bluetooth Transceiver Module, Stepper Motor, SG90 Continuous Rotation 360 Degree Servo Motor, Servo Motor SG-90 180 Degree, Jumper Wire, Arduino Voice Control||This prototype prints the braille mechanism on a paper which helps the blind people to read it. The mechanism behind this are creating linear motion for writer with the help of stepper motor, which provides high accuracy. To press braille mechanism in the paper, they needed up and down motion which was acquired with the help of servo meter. But this could also have been acquired with the help of solenoid actuator. A bluetooth module is set to go for arduino voice control.|https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/|
+
+## 4. Braille Embosser
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Braille%20Embosser.jpg" width="600">
+
+Fig 3. Braille Embosser [2]
+
+|SL. No.|Electronics|Mechanical|Mechanism/Working Principle Identified|Links|
+|-------|-----------|----------|--------------------------------------|-----|
+|1.|Arduino Mega, RAMPS Board, Stepper Driver, End Stops, Servomotor, Linear-Motion Bearing, Stepper||In this prototype, the frame is built first using 3D printing. The encoder is the main part in the embosser. This prototype prints the braille mechanism on the paper.|https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/|
 
 ## 5. Braille Translator
 
