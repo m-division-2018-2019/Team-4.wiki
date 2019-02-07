@@ -86,14 +86,18 @@ Fig 6. Braille Representation Using Raspberry Pi [6]
 |-------|-----------|----------|--------------------------------------|-----|
 |1.|Raspberry Pi, LED Lights, Connecting Wires, PC Connection||This is a Braille Generator prototype created using Raspberry Pi.They use Raspberry Pi to convert from file txt that they get from their connected computer to the braille text.The LED visualize the Braille, and the box with 6 hole visualize the Braille. The holes can be exchanged with solenoid actuator, which will help the blind to read by using hand over the scripted braille and due to raised points out of 6 and they can recognize the character.|https://www.youtube.com/watch?v=Cs96dkFg2wA|
 
-### A RING TO READ ANY TEXT
+## 6. A Ring To Read Any Text
 ![](https://www.bbvaopenmind.com/wp-content/uploads/2015/04/BBVA-OpenMind-ventana-braile-reportaje-1-1-1.jpg)
+Fig 7. Finger Reader [7]
 
 Print is everywhere. But rarely does a menu, magazine, or business card get translated into Braille. For situations in which Braille text isn’t available, MIT researchers are developing a hyper-intelligent reading ring for the visually impaired.
 Many of us learned to read dragging our finger across the paper to avoid getting lost. This intuitive gesture can help blind and visually impaired people to interpret printed text through a ring-like device that is able to recognize text and read it aloud.
 The ring, developed by researchers at the MIT Media Laboratory, uses an algorithm specially created to recognize words, which in turn are then sent to a program that reads them aloud. As the person moves his/her finger across the page, the device emits signals –in the form of sounds or vibrations- to prevent switching lines unintentionally.
-
 In its current stage of development, the ring must be connected to a computer that interprets and reads the text, but its creators are already developing a version that could run on a mobile phone.
+
+## 7. OrCam MyReader
+
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/orcam155_1.jpg" width="500" height="300">
 
 <b>References:
 1) https://forum.arduino.cc/index.php?topic=303357.0
@@ -102,16 +106,18 @@ In its current stage of development, the ring must be connected to a computer th
 4) https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/
 5) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
 6) https://www.youtube.com/watch?v=Cs96dkFg2wA
-7) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
+7) https://www.bbvaopenmind.com/en/technology-for-blind-people-beyond-braille/
+8) https://www.orcam.com/en/myreader2/
+9) https://en.wikipedia.org/wiki/Braille
+10) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
 Aid for Visually Impaired in Reading Printed Text”,
 International Journal of Scientific & Engineering
 Research, Volume 4, Issue 5, May, 2013.
-8) Riley, Mike (March 7, 2012). Programming your
+11) Riley, Mike (March 7, 2012). Programming your
 Home: Automate with Arduino, Android, and your
 computer(1st edition). ISBN 978-1-934356-90-6.
-9) M. Smitha, T. Ayesha Rumana, “Talking Handheld
+12) M. Smitha, T. Ayesha Rumana, “Talking Handheld
 Device For Visually Challenged Person”, IJCSMC,
-Vol. 2, Issue. 5, May 2013.
-10) https://en.wikipedia.org/wiki/Braille
+Vol. 2, Issue. 5, May 2013. 
 
 ***
