@@ -47,7 +47,7 @@ PCC
 **Problem definition versions**:
 Based on the priorities of the objectives ,the constraints and the functions it must perform the versions of the problem definitions of different versions are stated below:-
 
-# * Version 1.1-" Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
+### # * Version 1.1-" Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
 
 # * Version 1.2- " Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke."
 
