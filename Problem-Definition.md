@@ -5,8 +5,8 @@
 |1.|What must be the prime purpose of the machine?|The machine that can accept data in the form of alphabets or words and convert it to Braille code.|Function|
 |2.|How must the information accessing take place?|The machine that should accept data from the smartphone . |Objective and Constraint|
 |3.|How must an input be given to the machine?|The input must be provided by the smartphone.|Constraint|
-|4.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|function and constraint|
-|5.|What might be the cost range of the desired machine?|The cost must be low and affordable|objective|
+|4.|How many letters must be displayed at a given instant?|The device must display one letter with the proper time gap.|Function and Constraint|
+|5.|What might be the cost range of the desired machine?|The cost must be low and affordable|Objective|
 |6.|What other features must the device include?|The features that the machine should possess may include led setup to indicate the letter being felt , time gap of 1 second after each letter of the same word and of 3 second after each word.|Constraint|
 |7.|What must the dimensions of the machine ?|The device must be compact satisfying that all the six dots can be felt in single move.|Constraint|
 |8.|What conditions must be satisfied when it is to be refreshable?|-The same space must be re-utilized to represent different letters and to ensure that it is economic and user friendly.|Function and Constraint|
@@ -34,6 +34,7 @@ Based on the information given the following table explains the requirements nee
 * Table mounted setup.
 
 ***
+PCC
 
 |GOALS|Showcase English Alphabets|Low and Affordable Cost|Accessibility by the Age Group|Table Mounted|Score|
 |-----|--------------------------|-----------------------|------------------------------|-------------|-----|
@@ -46,9 +47,11 @@ Based on the information given the following table explains the requirements nee
 **Problem definition versions**:
 Based on the priorities of the objectives ,the constraints and the functions it must perform the versions of the problem definitions of different versions are stated below:-
 
-* Version 1.1-" Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
-* Version 1.2- " Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke."
-*Version 1.3-"" Design a Braille generator that will showcase English alphabets in Braille tactile, produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter , with dimensions of the generator being such that the entire tactile cell can felt in a single stroke. The generator should be able to access the input information from the smart phone ,display ie. emboss the specific dots and must also be refreshable in terms that the space must be re-utilised. The prime function of the generator must be understanding and replicating the input."
+# * Version 1.1-" Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
+
+# * Version 1.2- " Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke."
+
+# *Version 1.3-" Design a Braille generator that will showcase English alphabets in Braille tactile, produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter , with dimensions of the generator being such that the entire tactile cell can felt in a single stroke. The generator should be able to access the input information from the smart phone ,display ie. emboss the specific dots and must also be refreshable in terms that the space must be re-utilised. The prime function of the generator must be understanding and replicating the input."
 
 
  
