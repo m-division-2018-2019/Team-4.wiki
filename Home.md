@@ -83,10 +83,10 @@ Fig 6. Braille Representation Using Raspberry Pi [6]
 |1.|Raspberry Pi, LED Lights, Connecting Wires, PC Connection||This is a Braille Generator prototype created using Raspberry Pi.They use Raspberry Pi to convert from file txt that they get from their connected computer to the braille text.The LED visualize the Braille, and the box with 6 hole visualize the Braille. The holes can be exchanged with solenoid actuator, which will help the blind to read by using hand over the scripted braille and due to raised points out of 6 and they can recognize the character.|https://www.youtube.com/watch?v=Cs96dkFg2wA|
 
 <b>References:
-1) https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/
-2) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
-3) https://forum.arduino.cc/index.php?topic=303357.0
-4) https://www.youtube.com/watch?v=3zqth08wQBs
+1) https://forum.arduino.cc/index.php?topic=303357.0
+2) https://www.youtube.com/watch?v=3zqth08wQBs
+3) https://www.instructables.com/id/Simple-Braille-Writer-Speech-to-Braille/
+4) https://www.instructables.com/id/OpenBraille-a-DIY-Braille-Embosser/
 5) https://www.youtube.com/watch?v=dEWokSm-bdE
 6) https://www.youtube.com/watch?v=Cs96dkFg2wA
 7) D. Sreenivasan, Dr. S. Poonguzhali ,”An Electronic
