@@ -20,6 +20,7 @@
 
 ***
 Based on the information given the following table explains the requirements needed for better analyzation.
+
 |S.L.No|Observations|Requirements|
 |------|------------|------------|
 |1.|Based on the requirement of conversion.|The machine should be programmed to represent Braille.Braille is a code consisting of six dots,the number and arrangement of these dots distinguish the letters.|
