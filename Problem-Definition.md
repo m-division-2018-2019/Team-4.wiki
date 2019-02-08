@@ -27,11 +27,7 @@ Based on the information given the following table explains the requirements nee
 |2.|It shall be greatly utilised in education sector.(schools,office)|It must be easily handled by young children(7-40) as well as profound for official use.|
 
 ***
-**Observations** **are**:
-* Showcase English alphabets.
-* Low and affordable cost.
-* Accessibility by age groups.
-* Table mounted setup.
+
 
 ***
 <b>PCC</b>
@@ -46,10 +42,15 @@ Based on the information given the following table explains the requirements nee
 ***
 ## **Problem Definition Versions**:
 ### Based on the priorities of the objectives ,the constraints and the functions it must perform the versions of the problem definitions of different versions are stated below:-
+<br>**Observations** **are**:
+* Showcase English alphabets.
+* Low and affordable cost.
+* Accessibility by age groups.
+* Table mounted setup.
 
 * <b>Version 1.1:<br>
 "Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
-Constraints are:
+<br>Constraints are:
 1. Input (Smartphone)
 2. 1 Letter display form proper time gap.
 3. Dimension (Compact, 6 Dots withing a single stroke)
@@ -57,7 +58,7 @@ Constraints are:
 
 * <b>Version 1.2:<br>
 "Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke."
-Functions are:
+<br>Functions are:
 1. Accessing the information
 2. Displaying with proper time gap
 3. Refresahble 
