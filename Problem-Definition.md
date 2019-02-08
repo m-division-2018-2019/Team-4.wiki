@@ -1,5 +1,4 @@
 
-***
 |S.L. No|Questions|Answers|Objectives\Constraints\Functions|
 |-------|---------|-------|--------------------------------|
 |1.|What must be the prime purpose of the machine?|The machine that can accept data in the form of alphabets or words and convert it to Braille code.|Function|
