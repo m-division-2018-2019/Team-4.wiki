@@ -28,8 +28,6 @@ Based on the information given the following table explains the requirements nee
 
 ***
 
-
-***
 <b>PCC</b>
 
 |GOALS|Showcase English Alphabets|Low and Affordable Cost|Accessibility by the Age Group|Table Mounted|Score|
@@ -49,8 +47,9 @@ Based on the information given the following table explains the requirements nee
 * Table mounted setup.
 
 * <b>Version 1.1:<br>
-"Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
-<br>Constraints are:
+"Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."</b>
+
+<b><br>Constraints are:</b>
 1. Input (Smartphone)
 2. 1 Letter display form proper time gap.
 3. Dimension (Compact, 6 Dots withing a single stroke)
@@ -58,7 +57,8 @@ Based on the information given the following table explains the requirements nee
 
 * <b>Version 1.2:<br>
 "Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke."
-<br>Functions are:
+
+<b><br>Functions are:</b>
 1. Accessing the information
 2. Displaying with proper time gap
 3. Refresahble 
