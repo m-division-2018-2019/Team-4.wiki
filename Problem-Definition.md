@@ -49,12 +49,26 @@ Based on the information given the following table explains the requirements nee
 
 * <b>Version 1.1:<br>
 "Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted."
+Constraints are:
+1. Input (Smartphone)
+2. 1 Letter display form proper time gap.
+3. Dimension (Compact, 6 Dots withing a single stroke)
+4. Speed - 12 Letters\min
 
 * <b>Version 1.2:<br>
 "Design a Braille generator that will showcase English alphabets in Braille tactile produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter with dimensions of the generator being such that the entire tactile cell can felt in a single stroke."
+Functions are:
+1. Accessing the information
+2. Displaying with proper time gap
+3. Refresahble 
+4. Understanding and Replication
+5. Embossing of the Cells
 
 * <b>Version 1.3:<br>
 "Design a Braille generator that will showcase English alphabets in Braille tactile, produced in low and affordable budget. The generator should be accessible by diverse age group(7-40 yrs) and must be table mounted.The input must be supported from a smart phone .It must display a single letter , with dimensions of the generator being such that the entire tactile cell can felt in a single stroke. The generator should be able to access the input information from the smart phone ,display i.e. emboss the specific dots and must also be refreshable in terms that the space must be re-utilised. The prime function of the generator must be understanding and replicating the input."
+
+***
+
 
 
 ***
