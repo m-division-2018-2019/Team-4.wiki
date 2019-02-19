@@ -17,3 +17,7 @@
 |Accessibility by Age Group|8|0|+(+8)|-(-8)|+(+8)|
 |Table Mounted Setup|7|0|0|0|0|
 |Total|34|0|+17|-17|-10|
+<br>
+<b>The Best Concept Selected is <u>Design Idea 3</u>.</b>
+
+***
