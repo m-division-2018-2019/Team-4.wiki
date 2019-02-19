@@ -34,7 +34,7 @@
 ||Low And Affordable Cost|+9|--------|
 ||Accessibility by Age Group|+8|--------|
 ||Table Mounted Setup|0|--------|
-|<b>Design Idea No. 3</b>|<b>Objective</b>|<b>Score Given</b>|<b>Justification</b>|
+|<b>Design Idea No. 3</b>|<p align="center"><b>Objective</b></p>|<b>Score Given</b>|<b>Justification</b>|
 |<b></b>|Showcase English Alphabets|0|--------|
 ||Low And Affordable Cost|-9|--------|
 ||Accessibility by Age Group|-8|--------|
