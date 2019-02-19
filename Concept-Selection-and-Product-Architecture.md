@@ -1,0 +1,19 @@
+# Prioritize Objectives
+
+|Objectives|Weightage|
+|----------|---------|
+|Showcase English Alphabets|10|
+|Low and Affordable Cost|9|
+|Accessibility by Age Group|8|
+|Table Mounted Setup|7|
+
+***
+# PUGH Chart
+
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Showcase English Alphabets|10|0|0|0|0|
+|Low And Affordable Cost|9|0|+(+9)|-(-9)|--(-18)|
+|Accessibility by Age Group|8|0|+(+8)|-(-8)|+(+8)|
+|Table Mounted Setup|7|0|0|0|0|
+|Total|34|0|+17|-17|-10|
