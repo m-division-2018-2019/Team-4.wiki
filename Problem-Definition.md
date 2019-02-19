@@ -60,7 +60,7 @@ Based on the information given the following table explains the requirements nee
 <b><br>Functions are:</b>
 1. Accessing the information
 2. Displaying with proper time gap
-3. Refresahble 
+3. Refreshable 
 4. Understanding and Replication
 5. Embossing of the Cells
 
