@@ -21,3 +21,26 @@
 <b>The Best Concept Selected is <u>Design Idea 3</u>.</b>
 
 ***
+# Justifications
+
+|Design Idea No.|Objective|Score Given|Justification|
+|---------------|---------|-----------|-------------|
+|<b>Design Idea No. 1</b>|Showcase English Alphabets|0|--------|
+||Low And Affordable Cost|0|--------|
+||Accessibility by Age Group|0|--------|
+||Table Mounted Setup|0|--------|
+|||||
+|<b>Design Idea No. 2</b>|Showcase English Alphabets|0|--------|
+||Low And Affordable Cost|+9|--------|
+||Accessibility by Age Group|+8|--------|
+||Table Mounted Setup|0|--------|
+|<b>Design Idea No. 3</b>|<b>Objective</b>|<b>Score Given</b>|<b>Justification</b>|
+|<b></b>|Showcase English Alphabets|0|--------|
+||Low And Affordable Cost|-9|--------|
+||Accessibility by Age Group|-8|--------|
+||Table Mounted Setup|0|--------|
+|<b>Design Idea No.</b>|<b>Objective</b>|<b>Score Given</b>|<b>Justification</b>|
+|<b></b>|Showcase English Alphabets|0|--------|
+||Low And Affordable Cost|-18|--------|
+||Accessibility by Age Group|+8|--------|
+||Table Mounted Setup|0|--------|
