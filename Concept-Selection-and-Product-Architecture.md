@@ -31,16 +31,16 @@
 ||Table Mounted Setup|0|--------|
 |||||
 |<b>Design Idea No. 2</b>|Showcase English Alphabets|0|--------|
-||Low And Affordable Cost|+9|--------|
-||Accessibility by Age Group|+8|--------|
+||Low And Affordable Cost|+9|The signals are sent via Bluetooth, which is affordable when compared to WiFi setup.|
+||Accessibility by Age Group|+8|It can be altered to meet the pace of the user.|
 ||Table Mounted Setup|0|--------|
-|<b>Design Idea No. 3</b>|<p align="center"><b>Objective</b></p>|<b>Score Given</b>|<b>Justification</b>|
-|<b></b>|Showcase English Alphabets|0|--------|
-||Low And Affordable Cost|-9|--------|
-||Accessibility by Age Group|-8|--------|
+|||||
+|<b>Design Idea No. 3</b>|Showcase English Alphabets|0|--------|
+||Low And Affordable Cost|-9|It requires 3D printing of the Cubes.|
+||Accessibility by Age Group|-8|It is projected in the vertical fashion.|
 ||Table Mounted Setup|0|--------|
-|<b>Design Idea No.</b>|<b>Objective</b>|<b>Score Given</b>|<b>Justification</b>|
-|<b></b>|Showcase English Alphabets|0|--------|
-||Low And Affordable Cost|-18|--------|
-||Accessibility by Age Group|+8|--------|
+|||||
+|<b>Design Idea No. 4</b>|Showcase English Alphabets|0|--------|
+||Low And Affordable Cost|-18|It uses Metec P20 Braille cell which works on Piezo Actuators. And therefore has high cost.|
+||Accessibility by Age Group|+8|8 dot display, which will help us depict other symbols.|
 ||Table Mounted Setup|0|--------|
