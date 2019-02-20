@@ -44,3 +44,5 @@
 ||Low And Affordable Cost|-18|It uses Metec P20 Braille cell which works on Piezo Actuators. And therefore has high cost.|
 ||Accessibility by Age Group|+8|8 dot display, which will help us depict other symbols.|
 ||Table Mounted Setup|0|--------|
+
+***
