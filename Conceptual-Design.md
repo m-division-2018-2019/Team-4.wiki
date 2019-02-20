@@ -19,7 +19,7 @@
 ***
 # Morphological Chart
 
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Screenshot%20(78).png" width="900" height="600">
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Screenshot%20(82).png" width="900" height="500">
 
 ***
 # Conceptual Design
