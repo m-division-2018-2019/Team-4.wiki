@@ -32,7 +32,7 @@
 |||||
 |<b>Design Idea No. 2</b>|Showcase English Alphabets|0|--------|
 ||Low And Affordable Cost|+9|The signals are sent via Bluetooth, which is affordable when compared to WiFi setup.|
-||Accessibility by Age Group|+8|It can be altered to meet the pace of the user.|
+||Accessibility by Age Group|+8|It is palm size and have edges which don't cut. It can be altered to meet the pace of the user.|
 ||Table Mounted Setup|0|--------|
 |||||
 |<b>Design Idea No. 3</b>|Showcase English Alphabets|0|--------|
