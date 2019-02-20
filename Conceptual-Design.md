@@ -9,7 +9,7 @@
 <br>3. Indication
 <br>4. Displaying </b>
 <br><br>
-<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/New%20Org%20Chart%20for%20New%20Employees%20%20.png" width="1000" height="700">
+<img src="https://github.com/m-division-2018-2019/Team-4/blob/master/Function%20Tree.png" width="1000" height="700">
 
 ***
 # Glass Box Representation
